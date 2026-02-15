@@ -14,6 +14,8 @@ var handlebars = require('hbs');
 // Bring in the database
 require('./app_api/models/db');
 
+var cors = require('cors');
+
 var app = express();
 
 // View engine setup
@@ -31,6 +33,9 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
+
+// Enable CORS for Angular frontend
+app.use('/api', cors({ origin: 'http://localhost:4200' }));
 
 // Routes
 app.use('/', indexRouter);
