@@ -1,9 +1,11 @@
-var express = require('express');
-var router = express.Router();
-const ctrlMain = require('../controllers/main');
+const express = require("express");
+const router = express.Router();
 
-/* GET home page. */
-router.get('/', ctrlMain.index);
+// Home page
+router.get('/', (req, res) => {
+    res.render('index'); // render your main Handlebars template
+});
 
+// You can add more front-end routes here if needed
 
 module.exports = router;

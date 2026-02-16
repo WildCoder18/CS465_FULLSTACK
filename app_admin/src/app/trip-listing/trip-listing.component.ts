@@ -50,8 +50,7 @@ export class TripListingComponent implements OnInit {
 
   // new method for the button
   public addTrip(): void {
-    this.router.navigate(['add-trip']);
-    console.log('Navigating to add-trip component');
-  }
+  this.router.navigate(['add-trip']);
+}
 
 }
