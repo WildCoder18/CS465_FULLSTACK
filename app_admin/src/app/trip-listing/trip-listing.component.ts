@@ -1,7 +1,7 @@
 import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-
+import { AuthenticationService } from '../services/authentication.service';
 import { TripCardComponent } from '../trip-card/trip-card.component';
 import { Trip } from '../models/trip';
 import { TripDataService } from '../services/trip-data.service'; 
@@ -23,7 +23,8 @@ export class TripListingComponent implements OnInit {
   constructor(
     private tripDataService: TripDataService,
     private router: Router,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private authenticationService: AuthenticationService
   ) {
     console.log('TripListingComponent constructor');
   }
@@ -51,6 +52,10 @@ export class TripListingComponent implements OnInit {
   // new method for the button
   public addTrip(): void {
   this.router.navigate(['add-trip']);
+}
+
+public isLoggedIn(): boolean {
+  return this.authenticationService.isLoggedIn();
 }
 
 }

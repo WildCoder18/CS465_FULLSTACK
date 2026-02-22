@@ -20,8 +20,11 @@
 
     <div class="d-flex justify-content-between">
       <!-- Edit Trip button -->
-      <button (click)="editTrip(trip.code)" class="btn btn-info">
-        Edit Trip
+      <button 
+      *ngIf="isLoggedIn()" 
+        (click)="editTrip(trip.code)" 
+        class="btn btn-info">
+          Edit Trip
       </button>
     </div>
   </div>
