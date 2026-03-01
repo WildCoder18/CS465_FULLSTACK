@@ -1,3 +1,41 @@
+## Architecture
+## Functionality
+## Testing
+## Reflection
+
+Technologies Used
+
+Node.js
+
+Express
+
+MongoDB
+
+Mongoose
+
+JavaScript
+
+JSON
+
+RESTful APIs
+
+Authentication with Passport
+
+
+Key Features
+
+Customer-facing travel data interface
+
+Administrative content management
+
+Secure login authentication
+
+Protected API endpoints
+
+JSON-based frontend/backend communication
+
+## CS 465 Module Eight Journal Reflection
+
 CS 465 – Full Stack Web Application
 Module Eight Journal Reflection
 Architecture
