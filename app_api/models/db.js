@@ -57,7 +57,8 @@ process.on('SIGTERM', () => {
     process.exit(0); 
 }); 
 
-// Import Mongoose schema
-require('./travlr'); 
+// Import Mongoose schemas
+require('./travlr');
+require('./user');
 
 module.exports = mongoose;
