@@ -1,7 +1,4 @@
 ## Architecture
-## Functionality
-## Testing
-## Reflection
 
 Technologies Used
 
